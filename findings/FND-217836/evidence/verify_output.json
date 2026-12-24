@@ -1,0 +1,29 @@
+{
+  "model": "bitcoin_hashes 0.14.101 portable ring and SHA-NI msg0..msg3",
+  "cases_checked": 512,
+  "failures": 0,
+  "example": {
+    "domain": "sl",
+    "pad": "0x36",
+    "original_block_hex": "1b37ccaeb0a407d9d6b2a5a7cc6ad074363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636",
+    "final_16_schedule_words_hex": [
+      "101a5f69",
+      "45f31196",
+      "d8a5b987",
+      "38eedc38",
+      "631c6509",
+      "6a5e59cd",
+      "1121d05c",
+      "21b747cc",
+      "af791747",
+      "d5917c87",
+      "e2d5d488",
+      "31aed5f3",
+      "23dc3ced",
+      "5648f104",
+      "6ce35a71",
+      "81002561"
+    ],
+    "recovered_block_hex": "1b37ccaeb0a407d9d6b2a5a7cc6ad074363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636"
+  }
+}
